@@ -8,6 +8,4 @@ This app allows users to:
 - View only **favorite meals**.
 - Switch between search, category, and favorites view without refreshing the page.
 
-The main recipes area is inside the element:
-```html
-<div id="recipesContainer"></div>
+
